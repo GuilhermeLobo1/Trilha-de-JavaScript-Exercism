@@ -1,0 +1,1 @@
+Soluções dos desafios da trilha de JavaScript do Exercism.org com foco em lógica, testes e boas práticas
